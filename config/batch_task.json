@@ -1,0 +1,34 @@
+{
+  "task_AM": [
+    "GenTradeInfo"
+    , "GenCpnAndFixingCpn"
+    , "CalcCloseBond"
+    , "CalcCloseSwap"
+    , "CalcCloseSpot"
+    , "CalcSwapEtc"
+    , "CloseEqty"
+    , "CloseCpFunding"
+    , "CalcFunding"
+    , "CalcEtc"
+    , "CalcFwdCcy"
+    , "UpdateCcpAdjustment"
+    , "CcySwapUpdate"
+    , "SetCurves"
+    , "CalcMktRateExp"
+    , "CalcPv01"
+    , "GenCcyBasisSlope"
+    , "CalcBizOneCashFlow"
+    , "CalcStatData"
+    , "ConvexAdjust"
+    , "CloseAnalytics"
+    , "CloseCurveRisk"
+    , "CloseCarryMorning"
+  ],
+
+  "task_PM": [
+    "Ccypart1closeRenewal"
+    , "CloseCurveRiskNight"
+    , "AdjustSofrswapRisk"
+    , "CheckCurveRiskData"
+  ]
+}

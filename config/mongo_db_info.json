@@ -1,0 +1,17 @@
+{
+  "DEV":
+  {
+    "IP": "10.20.6.62",
+    "PORT": "27017",
+    "USER": "ficc_dev",
+    "PW": "ficc352!"
+  },
+
+  "ADMIN":
+  {
+    "IP": "10.20.6.62",
+    "PORT": "27017",
+    "USER": "ficc_admin",
+    "PW": "ficc352!"
+  }
+}
